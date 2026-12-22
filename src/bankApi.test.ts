@@ -3,7 +3,7 @@ import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 const calls: string[] = [];
 let sessionId: string | null = "sess-1";
 
-vi.mock("@compleadai/signals-web", () => ({
+vi.mock("@complead/signals-web", () => ({
   Region: { TR: "TR", EU: "EU", SANDBOX: "SANDBOX" },
   CompleadSignals: {
     init: vi.fn(),

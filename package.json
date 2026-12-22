@@ -9,7 +9,7 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "@compleadai/signals-web": "1.0.2"
+    "@complead/signals-web": "1.0.2"
   },
   "devDependencies": {
     "typescript": "^7.1.2",
