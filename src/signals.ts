@@ -1,4 +1,4 @@
-import { CompleadSignals, Region } from "@compleadai/signals-web";
+import { CompleadSignals, Region } from "@complead/signals-web";
 
 export function startSignals(): void {
   CompleadSignals.init({

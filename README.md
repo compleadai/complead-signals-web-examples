@@ -1,7 +1,7 @@
 # complead Signals web example
 
 A small bank web page (sign-up, login, transfer, sign-out and a consent banner) that shows how to integrate the
-[complead Signals web SDK](https://docs.complead.ai/signals-web/) (`@compleadai/signals-web` 1.0.0).
+[complead Signals web SDK](https://docs.complead.ai/signals-web/) (`@complead/signals-web` 1.0.2).
 
 ## What it shows
 
@@ -54,18 +54,18 @@ leaves your machine).
 With npm (used here):
 
 ```
-npm install --save-exact @compleadai/signals-web
+npm install --save-exact @complead/signals-web
 ```
 
 ```ts
-import { CompleadSignals, Region } from "@compleadai/signals-web";
+import { CompleadSignals, Region } from "@complead/signals-web";
 ```
 
 Or as a script tag, where the SDK is exposed as `CompleadSignals` (and `CompleadSignalsRegion`):
 
 ```html
-<script src="https://cdn.complead.ai/signals/1.0.0/signals.min.js"
-        integrity="sha384-TttO/0XPHWzuYAZGN0hutyMLmYZDwK61VNPPT7euvLbf9wruss1W2TJlVj/ibsI/" crossorigin="anonymous"></script>
+<script src="https://cdn.complead.ai/signals/1.0.2/signals.min.js"
+        integrity="sha384-G6kT1+TTpRcCs8LWcpTvT2wuii69ROnjF5oXX+Z8gstRvIlbh3fS2G7Y8No2GNGO" crossorigin="anonymous"></script>
 ```
 
 ## Content Security Policy

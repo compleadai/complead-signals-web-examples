@@ -1,4 +1,4 @@
-import { CompleadSignals } from "@compleadai/signals-web";
+import { CompleadSignals } from "@complead/signals-web";
 import { endSession } from "./signals";
 
 const baseUrl: string = import.meta.env.VITE_BANK_API_URL ?? "http://localhost:5000";
