@@ -1,11 +1,11 @@
 # complead Signals web example
 
 A small bank web page (sign-up, login, transfer, sign-out and a consent banner) that shows how to integrate the
-[complead Signals web SDK](https://docs.complead.ai/signals-web/) (`@complead/signals-web` 1.0.2).
+[complead Signals web SDK](https://docs.complead.ai/signals-web/) (`@complead/signals-web` 1.1.0).
 
 ## What it shows
 
-- `CompleadSignals.init` with a publishable key and a region (`SANDBOX` for `pk_test_` keys, `TR` or `EU` for live keys).
+- `CompleadSignals.init` with a publishable key and a region (`SANDBOX` for `pk_test_` keys, `DEFAULT` or `EU` for live keys).
 - `CompleadSignals.setConsent(granted)` from the consent banner.
 - `CompleadSignals.flush()` right before sign-up, login and transfer. It sends the queue at once, without
   waiting for the result.
@@ -39,7 +39,7 @@ npm run dev
 |---|---|
 | `VITE_BANK_API_URL` | Base URL of the bank backend. Default `http://localhost:5000`. |
 | `VITE_SIGNALS_KEY` | Publishable Signals key, `pk_test_...` (sandbox) or `pk_live_...`. |
-| `VITE_SIGNALS_REGION` | `SANDBOX` (default, with `pk_test_` keys), `TR` or `EU`. |
+| `VITE_SIGNALS_REGION` | `SANDBOX` (with `pk_test_` keys; used when not set), `DEFAULT` or `EU`. |
 
 The bank backend must allow this page's origin (CORS). The four example backends allow `http://localhost:5173` by
 default through their `BANK_ALLOWED_ORIGIN` setting and listen on port 5000.
@@ -64,8 +64,8 @@ import { CompleadSignals, Region } from "@complead/signals-web";
 Or as a script tag, where the SDK is exposed as `CompleadSignals` (and `CompleadSignalsRegion`):
 
 ```html
-<script src="https://cdn.complead.ai/signals/1.0.2/signals.min.js"
-        integrity="sha384-G6kT1+TTpRcCs8LWcpTvT2wuii69ROnjF5oXX+Z8gstRvIlbh3fS2G7Y8No2GNGO" crossorigin="anonymous"></script>
+<script src="https://cdn.complead.ai/signals/1.1.0/signals.min.js"
+        integrity="sha384-p9NtN2jvUw7IL4mG3gpxsHu9N9FGZc8Q9z3ScPp/SV8N2YDm3zKDsSdhSiT+TJdf" crossorigin="anonymous"></script>
 ```
 
 ## Content Security Policy
@@ -78,7 +78,7 @@ script-src 'self' 'nonce-...' https://cdn.complead.ai;
 connect-src 'self' https://sandbox-signals.complead.ai http://localhost:5000;
 ```
 
-Use `https://signals.complead.ai` (TR) or `https://signals-eu.complead.ai` (EU) with live keys, or your own
+Use `https://signals.complead.ai` (`DEFAULT`) or `https://signals-eu.complead.ai` (`EU`) with live keys, or your own
 first-party host when you set `baseUrl`.
 
 ## Bank API used

@@ -4,7 +4,7 @@ const calls: string[] = [];
 let sessionId: string | null = "sess-1";
 
 vi.mock("@complead/signals-web", () => ({
-  Region: { TR: "TR", EU: "EU", SANDBOX: "SANDBOX" },
+  Region: { DEFAULT: "DEFAULT", EU: "EU", SANDBOX: "SANDBOX" },
   CompleadSignals: {
     init: vi.fn(),
     setConsent: vi.fn(),
